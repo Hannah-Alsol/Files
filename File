@@ -1,0 +1,19 @@
+# Simple File Handling Example
+
+# Write mode (w) - create or overwrite a file
+with open("myfile.txt", "w") as f:
+    f.write("Hello, this is write mode.\n")
+
+# Read mode (r) - read the file content
+with open("myfile.txt", "r") as f:
+    print("Reading file in 'r' mode:")
+    print(f.read())
+
+# Append mode (a) - add new text at the end
+with open("myfile.txt", "a") as f:
+    f.write("This line is added using append mode.\n")
+
+# Read again to check appended content
+with open("myfile.txt", "r") as f:
+    print("\nReading after append:")
+    print(f.read())
